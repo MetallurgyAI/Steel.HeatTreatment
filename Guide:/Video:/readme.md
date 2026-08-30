@@ -3,7 +3,7 @@
 - [Heat Treating For Beginners](https://youtu.be/vsOKUm14zEU) by: @Blondihacks
 - [How to heat-treat an O1 knife blade using cheap common tools.](https://youtu.be/8bunCG6W6dA)
 - [Heat Treating Steel](https://youtu.be/JbsTpabc85k)
-- [
+- [Blacksmithing for beginners: Forging and Heat Treating Carbon Steel - 3](
 
 # Favorite:
 - [Heat Treatment -The Science of Forging (feat. Alec Steele)](https://youtu.be/6jQ4y0LK1kY) by: Real Engineering
