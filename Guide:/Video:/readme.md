@@ -2,6 +2,7 @@
 - [How To Heat Treat A Knife | The 4 Steps You NEED To Know](https://youtu.be/5HCVPg4MXOU)
 - [Heat Treating For Beginners](https://youtu.be/vsOKUm14zEU) by: @Blondihacks
 - [How to heat-treat an O1 knife blade using cheap common tools.](https://youtu.be/8bunCG6W6dA)
+- [Heat Treating Steel](https://youtu.be/JbsTpabc85k)
 - [
 
 # Favorite:
