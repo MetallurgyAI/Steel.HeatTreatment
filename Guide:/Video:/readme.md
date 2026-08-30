@@ -1,6 +1,7 @@
 - [How To Heat Treat / Temper Hand Tools & More!](https://youtu.be/I9lgwNp7v0E)
 - [How To Heat Treat A Knife | The 4 Steps You NEED To Know](https://youtu.be/5HCVPg4MXOU)
 - [Heat Treating For Beginners](https://youtu.be/vsOKUm14zEU) by: @Blondihacks
+- [How to heat-treat an O1 knife blade using cheap common tools.](https://youtu.be/8bunCG6W6dA)
 - [
 
 # Favorite:
