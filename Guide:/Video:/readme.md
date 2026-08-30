@@ -5,3 +5,7 @@
 - [Heat Treatment -The Science of Forging (feat. Alec Steele)](https://youtu.be/6jQ4y0LK1kY) by: Real Engineering
 - [Understanding Steels and Heat Treatment](https://youtu.be/VRBpqM6ESrg) by: @TheEfficientEngineer
 - [Intro to heat treatment of steel (hardening and tempering)](https://youtu.be/ulfCxDsVTWo) by: @AppliedScience
+
+## Series: by: [@artisanmakes](https://m.youtube.com/@artisanmakes)
+- [Heat Treating Alloy and Tool Steel - Heat Treatment 102](https://youtu.be/Qr-1fxX8tvo?l)
+- 
