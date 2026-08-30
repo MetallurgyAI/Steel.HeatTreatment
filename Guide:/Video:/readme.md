@@ -1,2 +1,3 @@
 - [How To Heat Treat / Temper Hand Tools & More!](https://youtu.be/I9lgwNp7v0E)
+- [How To Heat Treat A Knife | The 4 Steps You NEED To Know](https://youtu.be/5HCVPg4MXOU)
 - [
